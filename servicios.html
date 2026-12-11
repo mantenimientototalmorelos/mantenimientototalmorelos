@@ -10,12 +10,8 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand">
-        <span class="brand-mark">MTM</span>
-        <span class="brand-text">
-          <span class="brand-name">Mantenimiento Total Morelos</span>
-          <span class="brand-sub">Predictivo · Preventivo · Correctivo</span>
-        </span>
+      <a href="index.html" class="brand" aria-label="Inicio Mantenimiento Total Morelos">
+        <img src="logo.png" alt="Logo MTM Mantenimiento Total Morelos" class="brand-logo">
       </a>
 
       <nav class="nav-desktop">
@@ -41,128 +37,85 @@
   </header>
 
   <main>
-    <section class="page-banner">
-      <div class="container reveal">
-        <span class="eyebrow">Catálogo de servicios</span>
-        <h1>Todo lo que tu inmueble necesita, en un solo proveedor</h1>
-        <p>Venta, instalación, reparación y mantenimiento para casas, oficinas, consultorios, laboratorios, escuelas, hospitales e industria.</p>
+    <!-- Presentación principal de servicios -->
+    <section class="flyer-showcase">
+      <div class="container">
+        <div class="flyer-board reveal">
+          <div class="flyer-board-grid">
+            <div class="flyer-left">
+              <img src="logo.png" alt="MTM Mantenimiento Total Morelos" class="flyer-big-logo">
+              <div class="flyer-brand-title">Mantenimiento Total Morelos</div>
+              <div class="flyer-cities-text">CDMX - CUERNAVACA - CUAUTLA</div>
+              <div class="flyer-subtitle">VENTA, INSTALACIÓN,<br>REPARACIÓN, Y MANTENIMIENTO:</div>
+              <div class="flyer-facturamos-big">¡FACTURAMOS!</div>
+
+              <div class="btn-group" style="justify-content: center;">
+                <a href="tel:5667590286" class="btn btn-primary">Llamar a Matriz</a>
+                <a href="https://wa.me/525667590286?text=Hola%2C%20me%20interesa%20cotizar%20un%20servicio%20de%20MTM." target="_blank" rel="noopener" class="btn btn-whatsapp">Cotizar por WhatsApp</a>
+              </div>
+            </div>
+
+            <div class="flyer-right">
+              <ul class="flyer-services-list">
+                <li class="red">TABLAROCA <small>DUROCK, PLAFÓN, PASTA TEXTURIZADA</small></li>
+                <li class="blue">ALBAÑILERÍA</li>
+                <li class="red">HERRERÍA</li>
+                <li class="blue">VIDRIO Y ALUMINIO BISELADO</li>
+                <li class="red">CARPINTERÍA</li>
+                <li class="blue">AIRE ACONDICIONADO <small>RESIDENCIAL / COMERCIAL / INDUSTRIAL</small></li>
+                <li class="red">INSTALACIÓN ELÉCTRICA <small>RESIDENCIAL, COMERCIAL E INDUSTRIAL</small></li>
+                <li class="blue">INSTALACIÓN DE GAS LP ESTACIONARIO</li>
+                <li class="red">INTERFON Y VIDEO PORTERO</li>
+                <li class="blue">ALARMA Y CIRCUITO CERRADO DE TV.</li>
+                <li class="red">PLOMERÍA</li>
+                <li class="blue">CERCA ELECTRIFICADA</li>
+                <li class="red">CERRAJERÍA</li>
+                <li class="blue">PINTURA <small>INTERIORES Y EXTERIORES</small></li>
+                <li class="red">IMPERMEABILIZACIÓN</li>
+                <li class="blue">ALUCUBOND <small>(PANEL DE ALUMINIO COMPUESTO)</small></li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- Servicios complementarios integrados en cuadros -->
     <section class="section">
       <div class="container">
         <div class="reveal">
-          <h2 class="section-title">Filtra por especialidad</h2>
-          <div class="filter-bar">
-            <button class="filter-btn active" data-category="todos">Todos los servicios</button>
-            <button class="filter-btn" data-category="construccion">Remodelación y Acabados</button>
-            <button class="filter-btn" data-category="instalaciones">Clima, Luz y Gas</button>
-            <button class="filter-btn" data-category="seguridad">Seguridad y Accesos</button>
-            <button class="filter-btn" data-category="oficios">Herrería, Aluminio y Oficios</button>
+          <span class="eyebrow">También atendemos</span>
+          <h2 class="section-title">Línea blanca, remodelaciones y mantenimiento empresarial</h2>
+          <p class="section-lead">
+            Además de nuestros servicios principales, respaldamos proyectos integrales para hogares, negocios e instalaciones comerciales o industriales.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card reveal">
+            <span class="card-tag">Equipos</span>
+            <h3>Línea blanca</h3>
+            <ul class="check-list">
+              <li><strong>Instalación y puesta en marcha</strong> de equipos residenciales y comerciales.</li>
+              <li><strong>Mantenimiento preventivo y correctivo</strong> para prolongar su vida útil.</li>
+              <li><strong>Atención a marcas líderes</strong> como LG, Mabe, Maytag, Whirlpool, Winia, Daewoo, Samsung y Bosch.</li>
+            </ul>
+          </div>
+
+          <div class="card reveal">
+            <span class="card-tag">Espacios</span>
+            <h3>Remodelaciones y adecuaciones</h3>
+            <ul class="check-list">
+              <li><strong>Adecuación de áreas especializadas:</strong> cocinas, consultorios, laboratorios y hospitales.</li>
+              <li><strong>Mantenimiento institucional y corporativo</strong> en escuelas, oficinas, locales y empresas.</li>
+              <li><strong>Interiores y exteriores</strong> entregados limpios, garantizados y listos para operar.</li>
+            </ul>
           </div>
         </div>
 
-        <div class="grid-3">
-          <article class="card service-card reveal" data-category="construccion">
-            <span class="card-tag">Remodelación</span>
-            <h3>Tablaroca, Durock y plafones</h3>
-            <p>Muros divisorios, plafones lisos o registrables y aplicación de pasta texturizada para interiores y exteriores.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="construccion">
-            <span class="card-tag">Acabados</span>
-            <h3>Pintura interior y exterior</h3>
-            <p>Aplicación profesional en casas, fachadas, oficinas y naves comerciales con preparación adecuada de superficies.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="construccion">
-            <span class="card-tag">Protección</span>
-            <h3>Impermeabilización y reductores de calor</h3>
-            <p>Sistemas impermeabilizantes duraderos para evitar filtraciones, goteras y disminuir la temperatura interior.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="construccion">
-            <span class="card-tag">Obra ligera</span>
-            <h3>Albañilería y adecuaciones</h3>
-            <p>Remodelaciones, reparaciones estructurales menores, pisos, aplanados y adecuaciones en cocinas o locales.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="construccion">
-            <span class="card-tag">Fachadas</span>
-            <h3>Alucobond (Panel de aluminio compuesto)</h3>
-            <p>Instalación y mantenimiento de revestimientos de panel compuesto para fachadas modernas y resistentes.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="instalaciones">
-            <span class="card-tag">Climatización</span>
-            <h3>Aire acondicionado</h3>
-            <p>Venta, instalación, mantenimiento preventivo y reparación de equipos residenciales, comerciales e industriales.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="instalaciones">
-            <span class="card-tag">Electricidad</span>
-            <h3>Instalación eléctrica</h3>
-            <p>Cableado, tableros, balanceo de cargas, iluminación y corrección de fallas en nivel residencial, comercial e industrial.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="instalaciones">
-            <span class="card-tag">Gas LP</span>
-            <h3>Instalación de gas LP estacionario</h3>
-            <p>Líneas de gas, tanques estacionarios, detección de fugas y adecuaciones seguras bajo norma.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="instalaciones">
-            <span class="card-tag">Equipos</span>
-            <h3>Línea blanca</h3>
-            <p>Instalación, reparación y mantenimiento de equipos LG, Mabe, Maytag, Whirlpool, Winia, Daewoo, Samsung, Bosch y más.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="instalaciones">
-            <span class="card-tag">Hidráulica</span>
-            <h3>Plomería general</h3>
-            <p>Reparación de fugas, cambio de tuberías, tinacos, bombas, muebles de baño y mantenimiento hidráulico.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="seguridad">
-            <span class="card-tag">Vigilancia</span>
-            <h3>Alarma y Circuito Cerrado de TV</h3>
-            <p>Instalación y configuración de cámaras de seguridad (CCTV) y sistemas de alarma para monitoreo constante.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="seguridad">
-            <span class="card-tag">Perímetro</span>
-            <h3>Cerca electrificada</h3>
-            <p>Protección perimetral segura para viviendas, fraccionamientos, bodegas y negocios.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="seguridad">
-            <span class="card-tag">Accesos</span>
-            <h3>Interfon y videoportero</h3>
-            <p>Control de acceso y comunicación confiable para casas, edificios y oficinas.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="oficios">
-            <span class="card-tag">Cancelería</span>
-            <h3>Vidrio y aluminio biselado</h3>
-            <p>Fabricación, instalación y reparación de ventanas, puertas, canceles de baño y divisiones de oficina.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="oficios">
-            <span class="card-tag">Metalurgia</span>
-            <h3>Herrería</h3>
-            <p>Portones, protecciones, barandales, estructuras metálicas y reparaciones con acabados duraderos.</p>
-          </article>
-
-          <article class="card service-card reveal" data-category="oficios">
-            <span class="card-tag">Madera y accesos</span>
-            <h3>Carpintería y cerrajería</h3>
-            <p>Puertas, muebles a medida, ajustes de madera, cambio de chapas, cerraduras y mantenimiento general.</p>
-          </article>
-        </div>
-
-        <div class="btn-group reveal" style="margin-top: 40px;">
-          <a href="contacto.html" class="btn btn-primary">Pedir cotización sin costo</a>
-          <a href="tel:5667590286" class="btn btn-outline">Llamar ahora</a>
+        <div class="btn-group reveal" style="margin-top: 32px;">
+          <a href="contacto.html" class="btn btn-blue">Solicitar cotización sin costo</a>
+          <a href="nosotros.html" class="btn btn-outline">Ver marcas y clientes</a>
         </div>
       </div>
     </section>
@@ -196,7 +149,7 @@
       </div>
       <div class="footer-bottom">
         <span>© 2026 Mantenimiento Total Morelos (MTM).</span>
-        <span>Facturamos todos nuestros servicios.</span>
+        <strong>¡Facturamos todos nuestros servicios!</strong>
       </div>
     </div>
   </footer>
